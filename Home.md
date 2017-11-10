@@ -1,5 +1,5 @@
 # Parallel Coordinates
-Contributors: Dongmin Park and Paige Pfeiffer
+**Contributors: Dongmin Park and Paige Pfeiffer**
 
 ### Implementation
 Static Visualization
